@@ -1,0 +1,23 @@
+{
+  "name": "dados-atletas",
+  "version": "1.0.0",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "start": "ts-node src/dados-atletas.ts",
+    "test": "jest --watchAll"
+  },
+  "keywords": [],
+  "author": "Aldair Mendes",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@types/jest": "^30.0.0",
+    "jest": "^30.2.0",
+    "ts-jest": "^29.4.4",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
